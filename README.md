@@ -603,6 +603,7 @@ Anthropic 官方发布的关于 Agent Skills 的核心指南，是理解技术�
 | [**hlibsuslov/telegram-bot-ui**](https://github.com/hlibsuslov/telegram-bot-ui) | ![GitHub Repo stars](https://badgen.net/github/stars/hlibsuslov/telegram-bot-ui) | 让 Telegram 机器人看起来、用起来都像真正产品的 UI/UX Skill：消息文案、键盘与按钮、导航、可「停止」的流式 AI 回复、HTML 小组件与 Premium 表情；还能审查现有机器人的界面，附离线 Bot API 目录，随每次 Bot API 更新同步。兼容 Claude Code / Codex / Cursor / Gemini CLI / Copilot（MIT）。 |
 | [**questionpunk/research-skills**](https://github.com/questionpunk/research-skills) | ![GitHub Repo stars](https://badgen.net/github/stars/questionpunk/research-skills) | 面向问卷调研的 **22** 个 Agent Skills：发问卷前检查题目偏差、估算样本量，收回数据后做价格敏感度测试（Van Westendorp）、MaxDiff、NPS 与交叉表分析；计算交给带测试的 Python 脚本，无需注册账号（MIT）。 |
 | [**Akii SEO & AI Search Optimizer**](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![GitHub Repo stars](https://badgen.net/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer) | MIT 开源 Claude Code 插件，可检查网站的可抓取性、索引、结构化数据和失效链接，并审计 AI 搜索可见性。 |
+| [**leadsets/leadsets-skills**](https://github.com/leadsets/leadsets-skills) | ![GitHub Repo stars](https://badgen.net/github/stars/leadsets/leadsets-skills) | MIT 许可的 **50** 个 GTM Agent Skills：构建潜客名单、联系人富集与邮箱验证、客户研究、招聘信号与 CRM 清洗；通过远程 MCP 服务器 `https://mcp.leadsets.ai` 调用，兼容 Claude、ChatGPT 与 Cursor。 |
 
 #### 🛠️ 生态集成
 | 项目 | ⭐ Stars | 简介 |
