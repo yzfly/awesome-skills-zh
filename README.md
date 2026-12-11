@@ -854,6 +854,9 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 - [**Bringing Anthropic Skills to GitHub Copilot**](https://tiberriver256.github.io/ai%20and%20technology/skills-catalog-part-1-indexing-ai-context/)  
   探讨如何将 Anthropic Skills 的概念引入到 GitHub Copilot 及上下文索引中。这篇文章对于理解 Skills 如何跨平台迁移和集成具有很高的参考价值。
 
+- [**Claude finance plugin: every skill explained, with prompts**](https://agentsfinance.io/entries/guide-claude-finance-plugin-skills-prompts-2026/)  
+  逐个拆解 Anthropic 官方开源（Apache-2.0）的 finance 插件（knowledge-work-plugins）中的 8 个 Skills：记账分录、对账、财务报表、差异分析、SOX 测试、分录审核规则、结账管理与审计支持，说明安装方式、可用连接器和每个 Skill 的示例提示词，是理解 Skills 如何落地到财务/会计等垂直业务的英文参考。
+
 ---
 
 ## 👤 关于作者 (About)
