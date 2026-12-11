@@ -625,6 +625,7 @@ Anthropic 官方发布的关于 Agent Skills 的核心指南，是理解技术�
 | [**kitedotnew/kite-agent-plugins**](https://github.com/kitedotnew/kite-agent-plugins/tree/main/plugins/kite/skills/kite) | ![GitHub Repo stars](https://badgen.net/github/stars/kitedotnew/kite-agent-plugins) | Kite（[kite.new](https://kite.new)）官方出品的 `kite` 设计 Skill 与托管 MCP 服务器（`https://kite.new/api/mcp`，OAuth 登录）：让 Claude Code、Codex、Cursor 在团队共享的设计文件里绘制真实可编辑的图层（画板、文本、组件、自动布局），可复制到 Figma 或导出 HTML / React / Tailwind；有免费版。 |
 | [**ateymoori/oh-my-android**](https://github.com/ateymoori/oh-my-android) | ![GitHub Repo stars](https://badgen.net/github/stars/ateymoori/oh-my-android) | macOS 原生（SwiftUI）Android 模拟器控制面板，免费开源（MIT）：一键切换深色模式、字体缩放、RTL/语言、TalkBack、网络限速、GPS 模拟，并带 dp 单位 Layout Inspector；内置 stdio MCP server（18 个工具）和 `android-ui-check` Skill，让 Claude Code、Codex、Cursor 能查看并操作模拟器。 |
 | [**LogBrewCo/skills**](https://github.com/LogBrewCo/skills) | ![GitHub Repo stars](https://badgen.net/github/stars/LogBrewCo/skills) | LogBrew 官方出品的 4 个 Agent Skills 与托管 MCP 服务器（OAuth）：排查线上错误（读取堆栈、首次出现的版本，以及首个事件前后的日志和链路），为应用接入错误监控，查看产品分析，发布后对比新旧版本。兼容 Claude Code / Codex / Cursor / Gemini CLI / Antigravity。 |
+| [**buddy/buddy-plugin**](https://github.com/buddy/buddy-plugin) | ![GitHub Repo stars](https://badgen.net/github/stars/buddy/buddy-plugin) | Buddy.Works 官方出品的 Claude Code 插件与 `buddy` Skill：让编码智能体通过 Buddy CLI（`bdy`）部署应用、管理沙盒（Sandboxes）、发布制品、开放本地服务隧道、绑定域名，并运行流水线和审查 PR。`npx skills add buddy/buddy-plugin` 可为其他兼容智能体单独安装该 Skill。 |
 
 ---
 
