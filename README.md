@@ -824,6 +824,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**Aident-AI/aident-skill**](https://github.com/Aident-AI/aident-skill) | 工具接入 | ![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill) | Aident Loadout 的官方 Agent Skill（MIT，托管服务见 [aident.ai](https://aident.ai)）：让 Claude Code、Codex 等智能体在运行时发现并调用 Gmail、Slack、Linear、Notion 等工作应用与平台工具；已连接账号由 Aident Vault 托管，执行前做成本/风险预检，每次调用留有审计记录；也可通过远程 MCP（`https://loadout.aident.ai/mcp`）接入。安装见[官方接入说明](https://aident.ai/SETUP.md)；托管服务闭源，按量付费。 |
 | [**loootai/looot-skills**](https://github.com/loootai/looot-skills) | 数据接入 | ![GitHub Repo stars](https://badgen.net/github/stars/loootai/looot-skills) | looot 官方 Agent Skills（MIT）：通过一个 API Key 和预付余额调用商业数据接口，覆盖工作邮箱与电话查询、邮箱验证、公司与人员补全、网页转 Markdown；同时提供远程 MCP 服务器（托管服务见 [looot.ai](https://looot.ai)），按调用付费，无免费额度。 |
 | [**melthond/sharpen**](https://github.com/melthond/sharpen) | Claude Code 插件 | ![GitHub Repo stars](https://badgen.net/github/stars/melthond/sharpen) | 开启后，根据对话、代码和已安装的技能、代理与 MCP 工具，把每条提示词改写成具体的提示词，并在开始执行前请你确认。 |
+| [**FlicLabs/tellscreen-mcp**](https://github.com/FlicLabs/tellscreen-mcp) | 视频理解 | ![GitHub Repo stars](https://badgen.net/github/stars/FlicLabs/tellscreen-mcp) | Tellscreen Agent Skill 与远程 MCP 服务（MIT，托管服务见 [tellscreen.com](https://tellscreen.com)）：把录屏或视频链接（本地 .mp4/.mov/.webm、Loom 下载、公开网盘链接）转成带编号的修改清单，每条附原话、屏幕位置和时间点截图，也可直接打开浏览器录屏让用户「演示给 Agent 看」；适用于 Claude Code、Codex、Cursor（`npx skills add FlicLabs/tellscreen-mcp`）。免费方案无需注册账号（每月 5 份清单），Pro 付费。 |
 
 ---
 
