@@ -787,6 +787,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**ZhuLinsen/alphasift**](https://github.com/ZhuLinsen/alphasift) (AlphaSift) | ![GitHub Repo stars](https://badgen.net/github/stars/ZhuLinsen/alphasift) | 多市场定量选股、14 工具 + 4 资源只读 STDIO MCP 与无前瞻 Walk-Forward K 线形态回放引擎；覆盖 A 股/美/港/日/韩/台/印 7 市场，零实盘交易权限（Apache-2.0，仅供研究参考）。 |
 | [**jiji262/douyin-downloader · douyin-dl**](https://github.com/jiji262/douyin-downloader/tree/main/skills/douyin-dl) | ![GitHub Repo stars](https://badgen.net/github/stars/jiji262/douyin-downloader) | 抖音 Agent Skill：通过 `douyin-dl` 命令行查抖音热榜、按关键词搜作品、看用户主页资料、按时长录制直播、转写本地音视频，每条命令只输出一行 JSON，Claude Code、Codex 等 Agent 可直接判断结果；需本机安装 `douyin-dl-cli`，搜索要先登录抖音。 |
 | [**zhuchenyan212/wechat-account-guard**](https://github.com/zhuchenyan212/wechat-account-guard) (个微账号体检与封号自救) | ![GitHub Repo stars](https://badgen.net/github/stars/zhuchenyan212/wechat-account-guard) | 个人微信号账号体检与封号自救 Skill：风险分级、封禁类型判断、申诉材料清单、7 天恢复 SOP 与事件复盘模板，附健康自检 CSV 与报告模板；以规则、模板和人工判断为主，不代申诉、不承诺解封、不指导规避平台风控。 |
+| [**xuejinwei97/tianji-ziwei-skill**](https://github.com/xuejinwei97/tianji-ziwei-skill) (天纪紫微) | ![GitHub Repo stars](https://badgen.net/github/stars/xuejinwei97/tianji-ziwei-skill) | 确定性紫微斗数三层叠宫排盘 + 《天纪》阳宅 64 卦起卦 Agent Skill & CLI（严格 TypeScript、MIT 开源）：强制正月初一换年、区分早晚子时、内置 1986–1991 中国夏令时预警与《紫微斗数全书》亮度校订，消除大模型排盘幻觉；另附免费零登录在线版（[主站](https://tianji-ziwei-a26.pages.dev) · [2027 运势签](https://tianji-ziwei-a26.pages.dev/2027/) · [阳宅 64 卦](https://tianji-ziwei-a26.pages.dev/yangzhai/)）。 |
 
 ---
 
