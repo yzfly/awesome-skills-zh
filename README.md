@@ -627,6 +627,7 @@ Anthropic 官方发布的关于 Agent Skills 的核心指南，是理解技术�
 | [**LogBrewCo/skills**](https://github.com/LogBrewCo/skills) | ![GitHub Repo stars](https://badgen.net/github/stars/LogBrewCo/skills) | LogBrew 官方出品的 4 个 Agent Skills 与托管 MCP 服务器（OAuth）：排查线上错误（读取堆栈、首次出现的版本，以及首个事件前后的日志和链路），为应用接入错误监控，查看产品分析，发布后对比新旧版本。兼容 Claude Code / Codex / Cursor / Gemini CLI / Antigravity。 |
 | [**buddy/buddy-plugin**](https://github.com/buddy/buddy-plugin) | ![GitHub Repo stars](https://badgen.net/github/stars/buddy/buddy-plugin) | Buddy.Works 官方出品的 Claude Code 插件与 `buddy` Skill：让编码智能体通过 Buddy CLI（`bdy`）部署应用、管理沙盒（Sandboxes）、发布制品、开放本地服务隧道、绑定域名，并运行流水线和审查 PR。`npx skills add buddy/buddy-plugin` 可为其他兼容智能体单独安装该 Skill。 |
 | [**mailtrap/mailtrap-skills**](https://github.com/mailtrap/mailtrap-skills) | ![GitHub Repo stars](https://badgen.net/github/stars/mailtrap/mailtrap-skills) | Mailtrap 官方出品的 Agent Skills 合集（8 个 Skill，遵循 SKILL.md 开放标准）：通过 Email API 或 SMTP 发送事务与批量邮件，管理邮件模板、联系人与发信域名，接收入站邮件，并可将 SendGrid、Mailgun 等平台的模板迁移到 Mailtrap；也可作为 Agent Plugin 安装，同时加载 Mailtrap MCP 服务器。 |
+| [**Pitstop Brief**](https://github.com/jackpas23/pitstop/tree/main/skills/pitstop-brief) | ![GitHub Repo stars](https://badgen.net/github/stars/jackpas23/pitstop) | 在 Claude Code、Codex、Copilot CLI 和 Gemini CLI 中只读查看当前任务或已暂停任务的最新检查点，保留用户修正和下一步安排。 |
 
 ---
 
