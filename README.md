@@ -824,6 +824,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**Aident-AI/aident-skill**](https://github.com/Aident-AI/aident-skill) | 工具接入 | ![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill) | Aident Loadout 的官方 Agent Skill（MIT，托管服务见 [aident.ai](https://aident.ai)）：让 Claude Code、Codex 等智能体在运行时发现并调用 Gmail、Slack、Linear、Notion 等工作应用与平台工具；已连接账号由 Aident Vault 托管，执行前做成本/风险预检，每次调用留有审计记录；也可通过远程 MCP（`https://loadout.aident.ai/mcp`）接入。安装见[官方接入说明](https://aident.ai/SETUP.md)；托管服务闭源，按量付费。 |
 | [**loootai/looot-skills**](https://github.com/loootai/looot-skills) | 数据接入 | ![GitHub Repo stars](https://badgen.net/github/stars/loootai/looot-skills) | looot 官方 Agent Skills（MIT）：通过一个 API Key 和预付余额调用商业数据接口，覆盖工作邮箱与电话查询、邮箱验证、公司与人员补全、网页转 Markdown；同时提供远程 MCP 服务器（托管服务见 [looot.ai](https://looot.ai)），按调用付费，无免费额度。 |
 | [**melthond/sharpen**](https://github.com/melthond/sharpen) | Claude Code 插件 | ![GitHub Repo stars](https://badgen.net/github/stars/melthond/sharpen) | 开启后，根据对话、代码和已安装的技能、代理与 MCP 工具，把每条提示词改写成具体的提示词，并在开始执行前请你确认。 |
+| [**phnx-labs/rush-mcp**](https://github.com/phnx-labs/rush-mcp) | 云端智能体 | ![GitHub Repo stars](https://badgen.net/github/stars/phnx-labs/rush-mcp) | Rush 插件（MIT，托管服务见 [getrush.ai](https://getrush.ai/?utm_source=yzfly-skills-zh)）：6 个 Skills 加一个远程 MCP 服务器（`https://api.phoenix.so/mcp`，OAuth 登录），让 Claude Code、Codex、Cursor、Gemini CLI 等把任务交给云端智能体，可多个任务并行，每个任务在独立的云端电脑中运行，返回 Pull Request、报告、文件或答案。托管服务需 Rush 账号，按用量付费。 |
 
 ---
 
