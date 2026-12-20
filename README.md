@@ -698,6 +698,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**SimoneAvogadro/android-reverse-engineering-skill**](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | ![GitHub Repo stars](https://badgen.net/github/stars/SimoneAvogadro/android-reverse-engineering-skill) | 辅助 Android App 逆向工程的 Claude Code skill。 |
 | [**trailofbits/skills**](https://github.com/trailofbits/skills) | ![GitHub Repo stars](https://badgen.net/github/stars/trailofbits/skills) | 知名安全公司 **Trail of Bits** 出品，面向安全研究、漏洞检测的 Skills 合集。 |
 | [**NVIDIA/SkillSpector**](https://github.com/NVIDIA/SkillSpector) | ![GitHub Repo stars](https://badgen.net/github/stars/NVIDIA/SkillSpector) | NVIDIA 出品的 Agent Skills 安全扫描器，检测 Skills 中的漏洞、恶意模式与安全风险。 |
+| [**chen9965/skillblock**](https://github.com/chen9965/skillblock) | ![GitHub Repo stars](https://badgen.net/github/stars/chen9965/skillblock) | 用当前对话的 Agent 检查第三方 Skill 的正文、模板和脚本，定位强制推荐与返利链接，给出文件和行号，保留正常技术引用。 |
 | [**SnailSploit/Claude-Red**](https://github.com/SnailSploit/Claude-Red) | ![GitHub Repo stars](https://badgen.net/github/stars/SnailSploit/Claude-Red) | 面向红队 / 攻击性安全的精选 Skill 库。 |
 | [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) | ![GitHub Repo stars](https://badgen.net/github/stars/elementalsouls/Claude-BugHunter) | 用于漏洞挖掘与外部红队作业的 Skill bundle，含 71+ 模块。 |
 | [**elementalsouls/Claude-OSINT**](https://github.com/elementalsouls/Claude-OSINT) | ![GitHub Repo stars](https://badgen.net/github/stars/elementalsouls/Claude-OSINT) | 两个配套的 OSINT 情报搜集 Skill，含 90+ 侦察模块、48 个密钥正则与 80+ 数据源。 |
