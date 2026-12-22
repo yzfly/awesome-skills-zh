@@ -824,6 +824,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**Aident-AI/aident-skill**](https://github.com/Aident-AI/aident-skill) | 工具接入 | ![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill) | Aident Loadout 的官方 Agent Skill（MIT，托管服务见 [aident.ai](https://aident.ai)）：让 Claude Code、Codex 等智能体在运行时发现并调用 Gmail、Slack、Linear、Notion 等工作应用与平台工具；已连接账号由 Aident Vault 托管，执行前做成本/风险预检，每次调用留有审计记录；也可通过远程 MCP（`https://loadout.aident.ai/mcp`）接入。安装见[官方接入说明](https://aident.ai/SETUP.md)；托管服务闭源，按量付费。 |
 | [**loootai/looot-skills**](https://github.com/loootai/looot-skills) | 数据接入 | ![GitHub Repo stars](https://badgen.net/github/stars/loootai/looot-skills) | looot 官方 Agent Skills（MIT）：通过一个 API Key 和预付余额调用商业数据接口，覆盖工作邮箱与电话查询、邮箱验证、公司与人员补全、网页转 Markdown；同时提供远程 MCP 服务器（托管服务见 [looot.ai](https://looot.ai)），按调用付费，无免费额度。 |
 | [**melthond/sharpen**](https://github.com/melthond/sharpen) | Claude Code 插件 | ![GitHub Repo stars](https://badgen.net/github/stars/melthond/sharpen) | 开启后，根据对话、代码和已安装的技能、代理与 MCP 工具，把每条提示词改写成具体的提示词，并在开始执行前请你确认。 |
+| [**posttab/posttab-mcp**](https://github.com/posttab/posttab-mcp) | 社媒分发 MCP & Skills | ![GitHub Repo stars](https://badgen.net/github/stars/posttab/posttab-mcp) | 本地优先的浏览器原生社媒增长 Skills 与 MCP（[posttab.app](https://posttab.app)），通过本机 Chrome/Arc/Brave/Edge 标签页在 X、LinkedIn、Reddit、Substack、Medium、Threads、Bluesky、YouTube Shorts、TikTok、Instagram、Facebook 11 平台免费无限发布（无需社交 API Key）；含 4 个可复用 Skill（`npx skills add posttab/posttab-mcp`），Pro 解锁原生排期、监听互动与全平台指标回流。 |
 
 ---
 
