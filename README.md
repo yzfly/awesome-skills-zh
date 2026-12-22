@@ -824,6 +824,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**Aident-AI/aident-skill**](https://github.com/Aident-AI/aident-skill) | 工具接入 | ![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill) | Aident Loadout 的官方 Agent Skill（MIT，托管服务见 [aident.ai](https://aident.ai)）：让 Claude Code、Codex 等智能体在运行时发现并调用 Gmail、Slack、Linear、Notion 等工作应用与平台工具；已连接账号由 Aident Vault 托管，执行前做成本/风险预检，每次调用留有审计记录；也可通过远程 MCP（`https://loadout.aident.ai/mcp`）接入。安装见[官方接入说明](https://aident.ai/SETUP.md)；托管服务闭源，按量付费。 |
 | [**loootai/looot-skills**](https://github.com/loootai/looot-skills) | 数据接入 | ![GitHub Repo stars](https://badgen.net/github/stars/loootai/looot-skills) | looot 官方 Agent Skills（MIT）：通过一个 API Key 和预付余额调用商业数据接口，覆盖工作邮箱与电话查询、邮箱验证、公司与人员补全、网页转 Markdown；同时提供远程 MCP 服务器（托管服务见 [looot.ai](https://looot.ai)），按调用付费，无免费额度。 |
 | [**melthond/sharpen**](https://github.com/melthond/sharpen) | Claude Code 插件 | ![GitHub Repo stars](https://badgen.net/github/stars/melthond/sharpen) | 开启后，根据对话、代码和已安装的技能、代理与 MCP 工具，把每条提示词改写成具体的提示词，并在开始执行前请你确认。 |
+| [**trustabl/agent-reliability-analyzer**](https://github.com/trustabl/agent-reliability-analyzer) | 可靠性扫描 | ![GitHub Repo stars](https://badgen.net/github/stars/trustabl/agent-reliability-analyzer) | 开源（Apache-2.0）Go 命令行工具：用确定性规则静态扫描 AI Agent 与 MCP server 代码，覆盖 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP、LangChain/LangGraph、CrewAI、Pydantic AI、Vercel AI SDK、AutoGen 共 9 个 SDK 与 7 种语言，发现超时缺失、无限重试、工具输入未校验等可靠性与安全配置问题，并可把建议的修复作为定点编辑直接应用；全程本地运行，不调用 LLM、不上传代码，支持 human / JSON / SARIF 输出，自带 MCP server（`trustabl mcp`）与 Claude Code 插件。 |
 
 ---
 
