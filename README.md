@@ -789,6 +789,7 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**zhuchenyan212/wechat-account-guard**](https://github.com/zhuchenyan212/wechat-account-guard) (个微账号体检与封号自救) | ![GitHub Repo stars](https://badgen.net/github/stars/zhuchenyan212/wechat-account-guard) | 个人微信号账号体检与封号自救 Skill：风险分级、封禁类型判断、申诉材料清单、7 天恢复 SOP 与事件复盘模板，附健康自检 CSV 与报告模板；以规则、模板和人工判断为主，不代申诉、不承诺解封、不指导规避平台风控。 |
 
 ---
+| [**oaze-aigc/wechat-official-account-ops-skill**](https://github.com/oaze-aigc/wechat-official-account-ops-skill) | ![GitHub Repo stars](https://badgen.net/github/stars/oaze-aigc/wechat-official-account-ops-skill) | 微信公众号全链路托管（运行在 Muse 环境）：热点选题、原创写稿、授权配图、排版与定时草稿，发表前须管理员扫码确认、不可绕过；MIT，作者自荐，不承诺涨粉/收益。 |
 
 ## 🛠️ 工具与基础设施 (Tools & Infrastructure)
 
