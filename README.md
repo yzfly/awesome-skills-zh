@@ -787,6 +787,8 @@ GitHub 上 Star 数最高、最具话题度的单一用途 Skill。它们大多�
 | [**ZhuLinsen/alphasift**](https://github.com/ZhuLinsen/alphasift) (AlphaSift) | ![GitHub Repo stars](https://badgen.net/github/stars/ZhuLinsen/alphasift) | 多市场定量选股、14 工具 + 4 资源只读 STDIO MCP 与无前瞻 Walk-Forward K 线形态回放引擎；覆盖 A 股/美/港/日/韩/台/印 7 市场，零实盘交易权限（Apache-2.0，仅供研究参考）。 |
 | [**jiji262/douyin-downloader · douyin-dl**](https://github.com/jiji262/douyin-downloader/tree/main/skills/douyin-dl) | ![GitHub Repo stars](https://badgen.net/github/stars/jiji262/douyin-downloader) | 抖音 Agent Skill：通过 `douyin-dl` 命令行查抖音热榜、按关键词搜作品、看用户主页资料、按时长录制直播、转写本地音视频，每条命令只输出一行 JSON，Claude Code、Codex 等 Agent 可直接判断结果；需本机安装 `douyin-dl-cli`，搜索要先登录抖音。 |
 | [**zhuchenyan212/wechat-account-guard**](https://github.com/zhuchenyan212/wechat-account-guard) (个微账号体检与封号自救) | ![GitHub Repo stars](https://badgen.net/github/stars/zhuchenyan212/wechat-account-guard) | 个人微信号账号体检与封号自救 Skill：风险分级、封禁类型判断、申诉材料清单、7 天恢复 SOP 与事件复盘模板，附健康自检 CSV 与报告模板；以规则、模板和人工判断为主，不代申诉、不承诺解封、不指导规避平台风控。 |
+ | [**yuzhang-zhong/everyday-AIsafety-advisor**](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor) (每日 AI 安全教练) | ![GitHub Repo stars](https://badgen.net/github/stars/yuzhang-zhong/everyday-AIsafety-advisor) | 每天给你一件几分钟能做完的安全小事，从锁好主邮箱到限制 Agent 能碰的文件，共 100 条，记得做到哪一条；配套《高性价比安全指南》。 |
+ | [**yuzhang-zhong/HowToGetAlong · relationship-guide**](https://github.com/yuzhang-zhong/HowToGetAlong/tree/main/skills/relationship-guide) (高性价比关系指南) | ![GitHub Repo stars](https://badgen.net/github/stars/yuzhang-zhong/HowToGetAlong) | 回答人际沟通问题前先查书里的 274 条，按证据等级排序，注明出自第几章第几条，书里没有依据就直说。 |
 
 ---
 
