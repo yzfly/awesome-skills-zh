@@ -41,6 +41,7 @@
 - [官方文档 (Official Documentation)](#-官方文档-official-documentation)
 - [开源 Skills 库 (Open Source Skills)](#-开源-skills-库-open-source-skills)
 - [明星单项 Skills (Featured Standalone Skills)](#-明星单项-skills-featured-standalone-skills)
+- [persona-pack](https://github.com/Artificial-Persona/persona-pack) - MIT 零依赖 CLI，用于在 Claude Code 和 Codex 之间预览、安装与校验共享 `SKILL.md` 技能包并检测漂移。
 - [安全与逆向 (Security & Reverse Engineering)](#-安全与逆向-security--reverse-engineering)
 - [女娲 · 人物思维 Skill 生态 (Nuwa / Persona Skills)](#-女娲--人物思维-skill-生态-nuwa--persona-skills)
 - [中文社区 Skills (Chinese Community)](#-中文社区-skills-chinese-community)
